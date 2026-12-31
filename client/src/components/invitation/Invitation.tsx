@@ -308,7 +308,7 @@ export default function Invitation() {
           <div className="inv-vline inv-vline-2" ref={setEl("vline2")} />
           <div className="inv-text inv-venue" ref={setEl("dVenue")}>میزبان شماییم در «تالار فرهنگیان» صفائیه</div>
           <div className="inv-text inv-addr" ref={setEl("dAddr")}>یزد، بلوار تیمسار فلاحی، خیابان عدالت، سالن یاقوت</div>
-          <div className="inv-text inv-note" ref={setEl("dNote")}>چنانچه افتخار میزبانی از شما را نداریم، لطفا ما را مطلع فرمایید.</div>
+          <div className="inv-text inv-note" ref={setEl("dNote")}>در مراسم جشن عروسی و پاتختی با افتخار پذیرای حضور گرم شما عزیزان هستیم.</div>
         </div>
 
         <div className="inv-end" ref={setEl("end")} />
